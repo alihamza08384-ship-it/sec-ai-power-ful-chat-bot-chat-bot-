@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Powerhouse Chat",
+  "description": "A powerful AI chatbot that combines text, image generation, video generation and analysis, audio transcription, and text-to-speech capabilities into a single, unified interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
